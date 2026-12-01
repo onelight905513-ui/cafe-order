@@ -1,7 +1,7 @@
 // 카페 앱의 데이터 모양 — DAY 42에 React 앱(src/types.ts)으로 옮겨 씁니다
 
 // 분류 — 이 셋 가운데 하나만 됩니다(리터럴 union)
-type Category = "커피" \| "음료" | "디저트";
+type Category = "커피" | "음료" | "디저트";
 
 // 메뉴 하나의 모양 — 설명(desc)은 없어도 됩니다(optional)
 interface MenuItem {
@@ -9,7 +9,7 @@ interface MenuItem {
   name: string;
   price: number;
   category: Category;
-  desc ?: string;
+  desc?: string;
 }
 
 const cart: MenuItem[] = [
