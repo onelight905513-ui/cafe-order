@@ -84,4 +84,4 @@ export const OrderItem = sequelize.define<OrderItemModel>('OrderItem', {
 Order.hasMany(OrderItem, { foreignKey: 'order_id' });
 OrderItem.belongsTo(Order, { foreignKey: 'order_id' });
 // 담긴 메뉴가 어느 메뉴인지 — order_items.menu_id → menus.id
-OrderItem.	belongsTo(Menu, { foreignKey: 'menu_id' });
+OrderItem.belongsTo(Menu, { foreignKey: 'menu_id' });
