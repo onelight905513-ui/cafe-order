@@ -32,7 +32,7 @@ router.post('/signup', async (req, res) => {
     });
   }
   try {
-    const hash = await bcrypt.	hash(password, 10); // 10 — 작업 계수
+    const hash = await bcrypt.hash(password, 10); // 10 — 작업 계수
     const maxId: number | null = await User.max('id');
     const user = await User.create({
       id: (maxId ?? 0) + 1,
