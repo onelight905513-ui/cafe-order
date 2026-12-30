@@ -6,8 +6,8 @@
 
 | 무엇 | 지금 켜는 곳 | AWS에 배포하면 | DAY62~65에 해 볼 곳 |
 |---|---|---|---|
-| 화면 파일 (`npm run build`로 만든 dist) | 내 컴퓨터의 5173 포트 | Amazon S3 | GitHub Codespaces |
-| API 서버 (`server` 폴더) | 내 컴퓨터의 8081 포트 | Amazon EC2 | GitHub Codespaces |
+| 화면 파일 (`npm run build`로 만든 dist) | 내 컴퓨터의 5173 포트 | S3 | GitHub Codespaces |
+| API 서버 (`server` 폴더) | 내 컴퓨터의 8081 포트 | EC2 | GitHub Codespaces |
 | 메뉴 · 주문 · 회원 | TiDB Cloud | TiDB Cloud 그대로 | TiDB Cloud 그대로 |
 | 메뉴 캐시 · 로그인 세션 | Redis Cloud | Redis Cloud 그대로 | Redis Cloud 그대로 |
 
